@@ -1,0 +1,1 @@
+{"files": {"c1": "printf \"c\\na\\nb\\n\"", "c2": "LC_ALL=C sort", "c3": "head -n 2"}, "argv": ["./c1", "./c2", "./c3"], "stdin": ""}

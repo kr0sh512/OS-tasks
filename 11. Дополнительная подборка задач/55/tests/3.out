@@ -1,0 +1,2 @@
+signal SIGUSR1
+exit 42

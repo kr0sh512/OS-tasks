@@ -1,0 +1,3 @@
+а) 4·t_cycle + t_access (5·t_cycle, если считать полные циклы).
+б) max(4·t_access, t_cycle) + t_access. При t_cycle ≤ 4·t_access это 5·t_access. В исходном ключе записано 4·t_access + t_cycle: столько получится при том же предположении, если ждать не данных, а окончания последнего полного цикла.
+в) t_cycle + t_access.

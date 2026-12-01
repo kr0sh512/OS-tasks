@@ -1,0 +1,1 @@
+{"files": {"c1": "cat", "c2": "tr a-z A-Z", "c3": "sed -n 2p"}, "argv": ["./c1", "./c2", "./c3"], "stdin": "red\nblue\n"}

@@ -1,0 +1,17 @@
+PID = B; PPID = A
+PID = C; PPID = B
+
+PID = B; PPID = A
+PID = C; PPID = 1
+
+PID = C; PPID = B
+PID = B; PPID = A
+
+PID = B; PPID = 1
+PID = C; PPID = B
+
+PID = B; PPID = 1
+PID = C; PPID = 1
+
+PID = C; PPID = B
+PID = B; PPID = 1
